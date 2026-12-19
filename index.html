@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="UX 디자인과 IoT를 비교하고 나에게 맞는 진로 준비 계획을 만들어보세요.">
+<title>AI 진로 로드맵</title>
+<style>
+:root{font:16px/1.6 "Malgun Gothic",system-ui,sans-serif;color:#172b25;background:#f0f4ed;--green:#164635;--lime:#dbf49e;--line:#d9e3d9}*{box-sizing:border-box}body{margin:0}a{color:inherit}header,main,footer{max-width:1180px;margin:auto;padding-inline:28px}header{min-height:75px;display:flex;align-items:center;justify-content:space-between;gap:12px}header strong{font-size:1.08rem}header span,footer{color:#52695c}header b{display:inline-grid;place-items:center;background:var(--green);color:var(--lime);border-radius:9px;width:32px;height:32px;margin-right:9px}.hero{background:#123c30;color:white;border-radius:25px;padding:48px;display:grid;grid-template-columns:1.5fr 1fr;gap:38px;align-items:center}.hero h1{font-size:clamp(2rem,5vw,3.8rem);letter-spacing:-.07em;line-height:1.13;margin:12px 0 18px}.hero p{color:#d4e7dc;margin:0}.hero small{color:var(--lime);font-size:.9rem}.map{position:relative;border:1px solid #51736a;border-radius:20px;padding:24px;background:radial-gradient(circle at 1px 1px,#487267 1px,transparent 0) 0 0/16px 16px,#19483c;display:grid;gap:12px}.map div{border:1px solid #648578;border-radius:10px;padding:8px 14px;background:#1c4f40}.map div:nth-child(2){margin-left:20px}.map div:nth-child(3){margin-left:40px;background:var(--lime);color:#183c2f}.map b{margin-right:12px}.workspace{display:grid;grid-template-columns:minmax(290px,.85fr) minmax(0,1.5fr);gap:22px;margin:24px 0}.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:25px;min-width:0}h2,h3,p{margin:0 0 12px}h2{letter-spacing:-.05em;font-size:1.5rem}h3{font-size:1.07rem}.muted{color:#51685d}.section-title{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}.small{font-size:.88rem}.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}label,legend{font-weight:700;font-size:.92rem}label{display:block}fieldset{padding:0;border:0;margin:0 0 15px;min-width:0}legend{margin-bottom:6px}.field{margin-bottom:14px}select,input[type=number],textarea{width:100%;font:inherit;padding:8px 10px;border:1px solid #c6d5cb;background:#fbfdf9;color:inherit;border-radius:9px;margin-top:5px}textarea{resize:vertical}input[type=checkbox], progress{accent-color:#267252}.choice{background:#f5f8f2;border:1px solid var(--line);padding:8px;border-radius:9px}.choice:has(:checked){background:#e6f1dc;border-color:#87ab8b}button{font:inherit;font-weight:700;border-radius:9px;padding:9px 13px;cursor:pointer;border:1px solid var(--line);background:#f7faf4;color:var(--green)}button:hover{filter:brightness(.96)}.primary{background:var(--green);color:#fff;width:100%;border:0;margin-top:5px}.tag{font-size:.86rem;border-radius:999px;background:#e8f1de;color:#254e3c;padding:4px 10px}.summary{background:#eff5e8;padding:13px;border-radius:11px;margin:12px 0}.track{padding:16px 0;border-top:1px solid var(--line)}progress{width:100%;height:12px;display:block;margin:6px 0 14px}.steps{display:grid;gap:8px}.step{display:flex;gap:9px;border:1px solid var(--line);border-radius:11px;padding:9px;background:#fbfcfa}.step input{margin-top:6px;align-self:flex-start}.step span{display:block;font-weight:400}.step.done{background:#ecf4e7}.step.done strong{color:#356b53}.compare{display:grid;grid-template-columns:1fr 1fr;gap:16px}.resource{background:#f5f8f2;border-radius:12px;padding:16px}.resource a{display:inline-block;margin-top:7px;color:#18553e}.feedback{margin-top:12px}.status{min-height:1.4em;margin:8px 0 0;color:#35634d}footer{padding-block:23px}.error{color:#a5312d}.hero,.panel{box-shadow:0 8px 22px #18372808}:focus-visible{outline:3px solid #4d9b72;outline-offset:3px}@media(max-width:780px){.hero{grid-template-columns:1fr;padding:28px}.workspace{grid-template-columns:1fr}.map{max-width:420px}}@media(max-width:480px){header,main,footer{padding-inline:14px}.panel{padding:17px}.compare{grid-template-columns:1fr}.hero{padding:23px}.map{padding:15px}}
+input:not([type=checkbox]){width:100%;font:inherit;padding:8px 10px;border:1px solid #c6d5cb;background:#fbfdf9;color:inherit;border-radius:9px;margin-top:5px}[hidden]{display:none!important}.workspace{align-items:start}#roadmap{margin-bottom:20px}</style>
+</head>
+<body>
+<header><strong><b aria-hidden="true">↗</b>AI 진로 로드맵</strong><span class="small">AI, 내편만들기 · 기말 프로젝트</span></header>
+<main>
+<section class="hero"><div><small>진로 탐색 · 맞춤형 준비 계획</small><h1>내 상황에 맞는<br>진로를 찾아보세요.</h1><p>어떤 일을 해보고 싶은지 알려주세요. 전공과 경험, 현실적으로 쓸 수 있는 시간을 바탕으로 첫 번째 활동부터 제안해요.</p></div><div class="map" aria-label="진로 탐색 과정"><div><b>01</b>내 상황 입력</div><div><b>02</b>맞춤 질문에 답하기</div><div><b>03</b>준비 계획 만들기</div></div></section>
+<div class="workspace">
+<section class="panel" aria-labelledby="profile-title">
+<div class="section-title"><h2 id="profile-title">내 상황 입력</h2><button type="button" id="demo">예시 불러오기</button></div>
+<form id="profile">
+<label class="field">현재 신분<input name="role" required maxlength="80" placeholder="예: 고등학생, 대학생, 대학원생, 구직 중"></label>
+<label class="field">전공 또는 현재 공부하는 분야<input name="major" maxlength="80" placeholder="예: 인공지능학과, 시각디자인, 아직 미정"></label>
+<label class="field">관심 직무<input name="target" maxlength="100" placeholder="예: 게임 개발자, 상담사, 데이터 분석가"></label>
+<p class="small muted">전공과 관심 직무 중 하나만 입력해도 시작할 수 있어요.</p>
+<button class="primary" type="submit">맞춤 질문 받기</button>
+<p class="small status" id="profile-message" role="status"></p>
+</form>
+</section>
+<section class="panel" aria-labelledby="question-title"><h2 id="question-title" tabindex="-1">맞춤 질문</h2>
+<p id="question-intro" class="muted">내 상황을 입력하면 여기에 질문이 나와요.</p>
+<form id="questions" hidden><div id="question-fields"></div><button class="primary">내 로드맵 만들기</button></form>
+</section>
+</div>
+<section class="panel" id="roadmap" aria-labelledby="plan-title" hidden><div class="section-title"><h2 id="plan-title" tabindex="-1">나의 준비 로드맵</h2><span class="tag" id="progress-label"></span></div><div id="result"></div></section>
+</main>
+<footer>AI, 내편만들기 · 기말 프로젝트 <span class="small">· 입력 내용에 따라 질문과 계획을 만드는 규칙 기반 프로토타입</span></footer>
+<script>
+'use strict';
+const profile = document.querySelector('#profile');
+const questions = document.querySelector('#questions');
+const fields = document.querySelector('#question-fields');
+const roadmap = document.querySelector('#roadmap');
+const result = document.querySelector('#result');
+const work = [
+ {match:/데이터|통계|분석가|data/i, skill:'스프레드시트 정리, 통계, SQL, 시각화', practice:'관심 주제의 공개 데이터 표 하나에서 질문을 정하고, 그래프와 해석을 1쪽으로 정리하기', basic:'표의 누락값이나 중복을 확인하고 집계 만들기'},
+ {match:/디자인|ux|ui|일러스트|design/i, skill:'사용자 조사, 시각 구성, 화면 설계, 프로토타입', practice:'서비스 화면 또는 시각 자료 하나의 문제를 짚고 수정안을 만든 뒤 피드백 받기', basic:'참고 사례 한 개의 정보 배치와 사용 흐름 분석하기'},
+ {match:/iot|사물인터넷|임베디드|로봇|전자|전기/i, skill:'프로그래밍, 센서 입력, 회로 이해, 시뮬레이션', practice:'시뮬레이터에서 입력값에 따라 출력이 바뀌는 작은 장치를 만들고 두 조건으로 확인하기', basic:'관심 장치 하나의 입력·처리·출력 흐름을 그려보기'},
+ {match:/개발|소프트웨어|컴퓨터|인공지능|프로그래밍|\bai\b|엔지니어/i, skill:'프로그래밍, 디버깅, 협업, 문제 분해', practice:'관심 있는 문제를 해결하는 작은 기능을 만들고 입력 두 가지로 테스트하기', basic:'초급 실습 한 개를 따라 한 뒤 일부를 바꿔 결과 확인하기'},
+ {match:/상담|심리|복지|교육|교사|보건|간호/i, skill:'경청, 기록, 윤리, 자료 조사', practice:'공개된 가상 사례를 골라 상황, 필요한 정보, 해당 직무가 하는 일을 정리하기', basic:'공식 직무 소개에서 핵심 역할과 필수 자격 여부 확인하기'},
+ {match:/마케팅|광고|경영|영업|기획|콘텐츠|미디어/i, skill:'고객 조사, 글쓰기, 콘텐츠 제작, 성과 분석', practice:'공개 사례 하나의 대상과 목표를 분석하고 직접 메시지나 콘텐츠 초안 만들기', basic:'사례 두 개에서 목표와 성과를 판단하는 기준 비교하기'},
+ {match:/연구|화학|생명|물리|수학/i, skill:'논문 읽기, 자료 정리, 가설 설정, 결과 해석', practice:'공개 자료에서 관심 질문을 하나 골라 근거와 한계를 1쪽으로 정리하기', basic:'입문 자료 한 편의 질문, 방법, 결론을 각각 한 줄로 쓰기'}
+];
+const general = {skill:'자료 조사, 도구 사용, 의사소통, 결과물 정리', practice:'실제 업무 사례를 하나 찾아 입문자가 해볼 수 있는 작은 작업으로 줄이고 결과물 만들기', basic:'공개 직무 소개나 담당자 인터뷰 한 개에서 업무와 자주 쓰는 도구 정리하기'};
+let context;
+function clean(value){return String(value ?? '').trim();}
+function element(tag, value, className){
+ const node=document.createElement(tag);
+ node.textContent=value;
+ if(className) node.className=className;
+ return node;
+}
+function stageInfo(role){
+ if(/대학원/.test(role))return {question:'지금까지 해온 연구·실험·프로젝트 중 연결해보고 싶은 경험이 있나요?', action:'기존 연구나 프로젝트에서 옮겨 쓸 수 있는 역량을 결과물에 표시하세요.'};
+ if(/고등|중학|고교/.test(role))return {question:'좋아하는 교과목, 동아리 활동, 써본 도구 중 연결해보고 싶은 경험이 있나요?', action:'관련 전공 소개와 교내 과목·동아리에서 해볼 수 있는 활동을 함께 조사하세요.'};
+ if(/대학|학부/.test(role))return {question:'관련 수업, 동아리, 과제에서 해본 일이 있나요?', action:'수강 가능한 과목이나 교내 프로젝트 중 다음 학기에 이어갈 활동을 하나 고르세요.'};
+ if(/구직|무직|취준|이직/.test(role))return {question:'이전 경험에서 가져갈 강점과 준비하면서 걸리는 제약은 무엇인가요?', action:'관심 공고 두 건의 필수 요건을 확인하고 기존 경험으로 설명할 수 있는 항목을 표시하세요.'};
+ return {question:'현재 상황에서 활용할 수 있는 경험과 피해야 할 시간·비용 제약은 무엇인가요?', action:'현재 일정 안에서 이어갈 수 있는 활동 하나와 필요할 때 도움받을 곳 하나를 정하세요.'};
+}
+function ask(name,prompt,options={}){
+ const label=element('label',prompt,'field');
+ const input=document.createElement(options.numeric?'input':'textarea');
+ input.name=name;
+ input.required=true;
+ if(options.numeric){input.type='number';input.min='1';input.max='40';input.value='4';}
+ else {input.rows=2;input.maxLength=240;input.placeholder=options.placeholder??'아직 모르겠다면 그렇게 적어도 돼요.';}
+ label.append(input);fields.append(label);
+}
+function start(){
+ const data=Object.fromEntries(Array.from(new FormData(profile),([key,value])=>[key,clean(value)]));
+ const message=document.querySelector('#profile-message');
+ if(!data.role||(!data.major&&!data.target)){message.textContent='현재 신분과 전공 또는 관심 직무를 입력해 주세요.';return false;}
+ message.textContent='';
+ const subject=data.target||data.major+' 관련 진로';
+ const area=work.find(item=>item.match.test(data.target||data.major))||general;
+ const stage=stageInfo(data.role);
+ context={...data,subject,area,stage};
+ roadmap.hidden=true;
+ fields.replaceChildren();
+ document.querySelector('#question-intro').textContent=data.role+' · '+subject;
+ ask('interest',subject+'에서 어떤 업무나 주제를 가장 직접 해보고 싶나요?',{placeholder:'예: 실제 사용자 반응을 확인하는 일, 아직 탐색 중'});
+ ask('experience',subject+' 준비에 필요한 '+area.skill+' 중 해본 것과 처음인 것은 무엇인가요?');
+ ask('background',stage.question);
+ ask('goal','준비를 마쳤을 때 어떤 결과를 얻고 싶나요?',{placeholder:'예: 적성 확인, 첫 결과물 완성, 방학 중 인턴 지원'});
+ ask('priority','진로를 비교할 때 무엇이 가장 중요하고, 준비에 어떤 제약이 있나요?',{placeholder:'예: 흥미와 연봉, 주말에만 가능, 비용은 최소화'});
+ ask('hours','매주 준비에 쓸 수 있는 시간은 몇 시간인가요?',{numeric:true});
+ questions.hidden=false;
+ document.querySelector('#question-title').focus();
+ return true;
+}
+function makeRoadmap(answers){
+ const {subject,area,stage,target,role,major}=context;
+ const hours=Number(answers.hours);
+ const beginner=/처음|없음|없어|없습|안 해|모르|미정/.test(answers.experience);
+ const employment=/취업|지원|채용|이직|인턴/.test(answers.goal);
+ const portfolio=/포트폴리오|결과물|프로젝트/.test(answers.goal);
+ const exploratory=/모르|미정|아직|탐색/.test(answers.interest);
+ const comparisons=/연봉|급여|수입|돈|급여/.test(answers.priority)
+  ? '공개 급여가 있는 공고를 골라 지역과 경력 수준이 비슷한 조건끼리 비교하세요.'
+  : /안정|고용/.test(answers.priority)
+  ? '공고의 고용 형태와 자격 요건을 확인해 기록하세요.'
+  : '체험하면서 다시 해보고 싶었던 일과 부담스러웠던 일을 각각 적으세요.';
+ const explore=target?'공식 직업 정보나 실제 공고에서 '+subject+'의 주요 업무를 3개 골라보세요.':major+'에서 배운 내용을 활용하는 직무 2개를 찾아, 각각 하는 일과 준비 요건을 비교하세요.';
+ const practice=exploratory?' 직무와 맞을지 아직 고민된다면 먼저 30분만 체험하고 계속할 주제를 정하세요.':' 관심 활동인 ‘'+answers.interest+'’와 연결되는 주제를 고르세요.';
+ const finish=employment?'공고 한 건의 요건과 결과물을 연결해 지원용 설명 3줄을 작성하세요.':portfolio?'과정·결과·피드백을 한 페이지에 정리하고 링크나 사진을 붙이세요.':'체험 결과를 보며 계속 준비할지, 다른 방향을 시험해볼지 정하세요.';
+ return [
+  {title:'직무 탐색', effort:2, text:explore+' '+(major&&target?'전공인 '+major+'에서 활용할 수 있는 지식도 하나 표시하세요. ':'')+comparisons, deliverable:'직무 비교 메모'},
+  {title:beginner?'기초 역량 익히기':'경험을 활용해 부족한 역량 채우기', effort:beginner?4:3, text:beginner?area.basic+'부터 시작하세요.':'‘'+answers.experience+'’에서 이미 할 수 있는 작업을 한 번 재현하고, '+area.skill+' 중 부족한 하나만 연습하세요.',deliverable:'실습 기록 1개'},
+  {title:'작은 프로젝트 체험', effort:hours<=2?3:6, text:area.practice+'.'+practice+' '+(hours<=2?'한 번에 30~60분씩 나눠 진행하세요.':'완성 후 일하는 과정을 한 번 검토하고 수정할 점을 남기세요.'),deliverable:'작은 결과물 1개'},
+  {title:employment?'지원 준비 시작':'결과 검토와 다음 선택', effort:2, text:finish+' '+stage.action, deliverable:employment?'지원 준비 체크리스트':'다음 활동 1개'}
+ ].map(step=>({...step,role}));
+}
+function draw(answers){
+ const steps=makeRoadmap(answers);
+ let elapsed=0;
+ result.replaceChildren();
+ result.append(element('p',context.role+' · '+context.subject+' · 주 '+answers.hours+'시간','tag'));
+ const summary=element('div','','summary small');
+ summary.append(element('p','목표 · '+answers.goal),element('p','활용할 경험과 제약 · '+answers.background),element('p','진로 기준과 제약 · '+answers.priority));
+ result.append(summary);
+ const progress=document.createElement('progress');
+ progress.max=steps.length;
+ progress.value=0;
+ progress.setAttribute('aria-label','로드맵 진행률');
+ result.append(progress);
+ const badge=document.querySelector('#progress-label');
+ badge.textContent='0 / '+steps.length+'개 완료';
+ const list=element('div','','steps');
+ for(const step of steps){
+  const first=Math.floor(elapsed/Number(answers.hours))+1;
+  elapsed+=step.effort;
+  const last=Math.ceil(elapsed/Number(answers.hours));
+  const timing=(first===last?first:first+'–'+last)+'주차 · 약 '+step.effort+'시간';
+  const label=element('label','','step');
+  const checkbox=document.createElement('input');checkbox.type='checkbox';
+  checkbox.addEventListener('change',()=>{
+   label.classList.toggle('done',checkbox.checked);
+   progress.value=list.querySelectorAll('input:checked').length;
+   badge.textContent=progress.value+' / '+steps.length+'개 완료';
+  });
+  const content=document.createElement('span');
+  content.append(element('strong',step.title),element('span',timing,'muted small'),element('span',step.text),element('span','완료 기준 · '+step.deliverable,'muted small'));
+  label.append(checkbox,content);list.append(label);
+ }
+ result.append(list);
+ roadmap.hidden=false;
+ document.querySelector('#plan-title').focus();
+}
+profile.addEventListener('submit',event=>{event.preventDefault();start();});
+questions.addEventListener('submit',event=>{
+ event.preventDefault();
+ const answers=Object.fromEntries(Array.from(new FormData(questions),([key,value])=>[key,clean(value)]));
+ for(const [key,value] of Object.entries(answers)){
+  if(!value){questions.elements[key].value='';questions.elements[key].reportValidity();return;}
+ }
+ draw(answers);
+});
+document.querySelector('#demo').addEventListener('click',()=>{
+ Object.assign(profile.elements.role,{value:'고등학생'});
+ profile.elements.major.value='사회과학에 관심';
+ profile.elements.target.value='데이터 분석가';
+ if(start()){
+  const sample={interest:'공공데이터로 우리 동네 교통을 분석하기',experience:'엑셀은 써봤고 SQL은 처음',background:'학교 통계 수행평가에서 설문 결과를 정리했어요.',goal:'적성을 확인하고 첫 결과물 완성',priority:'흥미와 연봉, 무료 도구만 사용',hours:'3'};
+  for(const [name,value] of Object.entries(sample)) questions.elements[name].value=value;
+ }
+});
+</script>
+</body>
+</html>
